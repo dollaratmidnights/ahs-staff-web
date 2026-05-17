@@ -1,0 +1,19 @@
+// ตัวอย่าง JS ในฝั่งหน้าเว็บ
+function submitForm() {
+  const url = "URL_WEB_APP_ที่ก๊อปปี้มา";
+  const payload = {
+    action: "register",
+    name: document.getElementById("name").value,
+    studentId: document.getElementById("studentId").value,
+    rank1: document.getElementById("rank1").value,
+    rank2: document.getElementById("rank2").value,
+    rank3: document.getElementById("rank3").value
+  };
+
+  fetch(url, {
+    method: "POST",
+    body: JSON.stringify(payload)
+  }).then(response => {
+    alert("สมัครสตาฟสำเร็จ!");
+  });
+}
